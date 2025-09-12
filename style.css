@@ -7,33 +7,34 @@ body{
     align-items: center;
     height: 100vh;
     margin: 0;
-    background-color:#012840e4;
+    background-color:#f4f6f9;
+    transition: all 0.3s ease;
 }
 
 .container{
     text-align: center;
-    background-color:rgba(245, 245, 245, 0.681);
+    background-color:#ffffff;
     padding: 20px;
     border-radius: 8px;
-    box-shadow: 0 4ox 80px rgba(0, 0, 0, 0.515);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
     width: 90%;
     max-width: 600px;
-    border: 2px solid #023E73 ;
+    border: 2px solid #e0e0e0 ;
 }
 
 h1{
-    color: #1f1f1f;
+    color: #222222;
 }
 
 p{
-    color:#1f1f1f;
+    color:#555555;
     font-size: 1.1em;
 }
 
 button{
-    background-color: #023E73;
-    color: #f4f0ea;
-    padding: 5px 5px;
+    background-color: #4caf4fd2;
+    color: white;
+    padding: 8px 12px;
     border: none;
     border-radius: 5px;
     cursor: pointer;
@@ -43,60 +44,61 @@ button{
 }
 
 button:hover{
-    background-color: #0468BF;
+    background-color: #43a047;
 }
 
 button.remover{
-    background-color: #023E73;
-    color: #f4f0ea;
+    background-color: #ff6b6be0;
+    color: white;
     padding: 5px 5px;
     border: none;
     border-radius: 5px;
     cursor: pointer;
-    font-size: 0.6em;
+    font-size: 0.8em;
     margin-left: 5px;
     transition: background-color 0.2s ease;
 }
 button.remover:hover{
-    background-color: #0468BF;
+    background-color: #e55050;
 }
 
 button.editar{
-     background-color: #023E73;
-    color: #f4f0ea;
+     background-color: #ffd83dd8;
+    color: white;
     padding: 5px 5px;
     border: none;
     border-radius: 5px;
     cursor: pointer;
-    font-size: 0.6em;
+    font-size: 0.8em;
     margin-left: 5px;
     transition: background-color 0.2s ease;
 }
 button.editar:hover{
-    background-color: #0468BF;
+    background-color: #F4C534;
 }
 
 botao_lista{
-    background-color: #023E73;
+    background-color: #4caf4fd2;
 }
 .botao_lista:hover{
-    background-color: #0468BF;
-    color: #F4F0EA;
+    background-color: #43a047;
+    color: white;
 }
 
 ul{
     list-style: none;
-    padding: 0;
+    padding: 5px;
     margin-top: 20px;
 }
 
 ul li {
-    background-color: rgba(245, 245, 245, 0.681);
-    color: #012840;
+    background-color: #fafafa;
+    color: #333333;
     padding: 10px;
     margin: 5px 0;
-    border-radius: 5px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border:  1px xolid #e0e0e0;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
 }
 
 input[type="text"]{
@@ -105,16 +107,16 @@ input[type="text"]{
     max-width: 500px;
     margin-top: 10px;
     margin-bottom: 10px;
-    background-color:rgba(245, 245, 245, 0.681);
-    border: 2px solid #012840;
+    background-color:#ffffff;
+    border: 2px solid #cccccc;
     border-radius: 5px;
     font-size: 1em;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.799);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
     outline: none;
     transition: border-color 0.3s ease;
 }
 
 input[type="text"]:focus{
-    border-color: #012840;
-    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-color: #333333;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05);
 }
